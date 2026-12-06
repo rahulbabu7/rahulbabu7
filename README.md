@@ -39,8 +39,42 @@
 
 ### 🛠️ Languages and Tools
 
+**💻 Languages**
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,java,python,js,ts,html,css,vue,mongodb,mysql,git,linux,arch&perline=13" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,bash,js,ts" alt="languages" />
+</p>
+
+**⚡ Efficient AI / ML**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" alt="ml" />
+  <br/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/llama.cpp-1E1E1E?style=for-the-badge&logo=cplusplus&logoColor=white" alt="llama.cpp" />
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX" />
+</p>
+
+**🖥️ Self-Hosting & DevOps**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,cloudflare,grafana,prometheus,raspberrypi" alt="self-hosting" />
+  <br/>
+  <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox" />
+  <img src="https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white" alt="Tailscale" />
+</p>
+
+**🐧 Linux & Open Source**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,arch,debian,ubuntu,vim,git,github" alt="linux and oss" />
+</p>
+
+**🌐 Also worked with**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,vue,mongodb,mysql" alt="web" />
 </p>
 
 ---
