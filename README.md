@@ -98,6 +98,14 @@
 
 ---
 
+### 📫 Connect with me
+
+<p align="left">
+  <a href="mailto:rahulbabu7@protonmail.com"><img src="https://img.shields.io/badge/Email-rahulbabu7%40protonmail.com-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" /></a>
+</p>
+
+---
+
 <p align="center">
   <i>⚡ Lazy, but the commits keep coming.</i>
   <br/>
