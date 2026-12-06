@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/rahulbabu7">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=A+Lazy+Developer+from+India+%F0%9F%87%AE%F0%9F%87%B3;Learning+Efficient+AI+%E2%9A%A1;Making+models+smaller+and+faster+%F0%9F%A7%A0;Arch+user+btw+%F0%9F%90%A7;Football+fan+%E2%9A%BD+SIUUU" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=A+Lazy+Developer+from+India+%F0%9F%87%AE%F0%9F%87%B3;Learning+Efficient+AI+%E2%9A%A1;Making+models+smaller+and+faster+%F0%9F%A7%A0;Arch+user+btw+%F0%9F%90%A7;Cristiano+Ronaldo+%E2%9A%BD+SIUUU" alt="Typing SVG" />
   </a>
 </p>
 
@@ -101,7 +101,7 @@
 ### 📫 Connect with me
 
 <p align="left">
-  <a href="mailto:rahulbabu7@protonmail.com"><img src="https://img.shields.io/badge/Email-rahulbabu7%40protonmail.com-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:rahulbabukadaplackal@gmail.com"><img src="https://img.shields.io/badge/Email-rahulbabukadaplackal%40gmail.com-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
